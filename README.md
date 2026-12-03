@@ -2,6 +2,10 @@
 
 같은 2호선에서도 역 주변에 대학이 있는지, 사무실이 많은지에 따라 지하철이 붐비는 요일과 시간이 다를까? 서울 지하철 2호선의 신촌·이대와 역삼·선릉을 골라 2026년 1월부터 6월까지의 승하차 기록을 살펴봤다.
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jinsiger-ship-it/DA_Report/blob/main/subway_analysis.ipynb)
+
+Colab에서 **런타임 → 모두 실행**을 누르면 GitHub에서 데이터를 불러와 분석을 실행할 수 있다.
+
 ## 데이터와 비교 기준
 
 서울교통공사의 시간대별 승하차 자료에서 네 역의 2호선 기록을 골랐다. 주중(월요일부터 금요일까지)과 주말(토·일)은 날짜 수가 다르기 때문에, 승차와 하차를 더한 뒤 하루 평균으로 비교했다. 시간대별로는 주중 전체 하차 중 오전 7시부터 10시까지의 비중과 주중 전체 승차 중 오후 5시부터 8시까지의 비중을 구했다.
@@ -31,6 +35,6 @@
 
 ## 자료
 
-- [분석 노트북](./subway_analysis.ipynb) · [Colab에서 열기](https://colab.research.google.com/github/jinsiger-ship-it/DA_Report/blob/main/subway_analysis.ipynb) · [슬라이드](./presentation.pptx)
+- [분석 노트북](./subway_analysis.ipynb)
 - [서울교통공사 승하차 자료](https://www.data.go.kr/data/15099330/fileData.do) · [압축 CSV 1](./subway_ridership_20260630.csv.gz.part1) · [압축 CSV 2](./subway_ridership_20260630.csv.gz.part2)
 - [한국천문연구원 월력요항](https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026) · [관공서의 공휴일에 관한 규정](https://www.law.go.kr/lsInfoP.do?lsiSeq=285779&viewCls=lsRvsDocInfoR)
